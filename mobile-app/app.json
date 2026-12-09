@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Smart Watt Meter",
+    "slug": "smart-watt-meter-pzem004t",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#090d16",
+    "newArchEnabled": false,
+    "android": {
+      "package": "com.smartwattmeter.pzem004t",
+      "permissions": [
+        "android.permission.INTERNET"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.smartwattmeter.pzem004t"
+    },
+    "plugins": [
+      "expo-asset",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "enableProguardInReleaseBuilds": false,
+            "enableShrinkResourcesInReleaseBuilds": false,
+            "buildArchs": [
+              "arm64-v8a"
+            ]
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "f514697f-38ab-4f3a-9fef-029fa0ea106c"
+      }
+    }
+  }
+}
