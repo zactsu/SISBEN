@@ -1,0 +1,56 @@
+# ============================================================================
+# Secrets & Environment Variables (JANGAN PERNAH DI-UPLOAD KE GITHUB!)
+# ============================================================================
+.env
+.env.local
+.env.*.local
+*.env
+!*.env.example
+!.env.example
+secrets.h
+firmware/smart_watt_meter/secrets.h
+*.pem
+*.key
+*.jks
+*.keystore
+
+# ============================================================================
+# ESP32 Firmware (PlatformIO & Arduino Build Artifacts)
+# ============================================================================
+.pio/
+firmware/.pio/
+firmware/.vscode/.browse.c_cpp.db*
+firmware/.vscode/c_cpp_properties.json
+firmware/.vscode/launch.json
+firmware/.vscode/ipch
+*.bin
+*.elf
+*.map
+
+# ============================================================================
+# Web Dashboard (Vite + React) & Mobile App (Expo + React Native)
+# ============================================================================
+node_modules/
+web-dashboard/node_modules/
+web-dashboard/dist/
+web-dashboard/.vercel/
+mobile-app/node_modules/
+mobile-app/.expo/
+mobile-app/.expo-shared/
+mobile-app/dist/
+mobile-app/web-build/
+mobile-app/android/
+mobile-app/ios/
+*.tsbuildinfo
+
+# ============================================================================
+# Logs, OS & Editor Temporary Files
+# ============================================================================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
